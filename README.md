@@ -70,9 +70,9 @@ The following steps were performed to train and evaluate the models:
    - Compared model metrics to choose the best performer.
 
 #### Training Pipeline Design:
-![Training Pipeline](pipeline_screenshots/training_pipeline.png)
+<img width="1634" height="748" alt="training_pipeline_logistic" src="https://github.com/user-attachments/assets/4816313f-47da-4666-8919-a66a0ff3574b" />
+<img width="1634" height="748" alt="training_pipeline_logistic" src="https://github.com/user-attachments/assets/da2bb38c-c1e5-41d9-a8b9-3639942b11e0" />
 
----
 
 ### **Real-Time Inference Pipeline**
 To serve predictions, a separate inference pipeline was created.  
@@ -86,25 +86,18 @@ Web Service Input → Select Columns → Clean Missing Data → Preprocess Text
 
 
 #### Inference Pipeline Design:
-![Inference Pipeline](pipeline_screenshots/inference_pipeline.png)
+<img width="1631" height="823" alt="real_time_inference_pipeline_dt" src="https://github.com/user-attachments/assets/5df3be35-069f-4be5-8e8a-c022272435c8" />
+<img width="1643" height="807" alt="realtime_inference_pipeline_lr" src="https://github.com/user-attachments/assets/fd271048-6dea-4cea-8832-c1ab05957f90" />
 
 ---
 
 ## 📊 Model Evaluation
 
-| Metric                | Logistic Regression | Two-Class Decision Forest |
-|-----------------------|---------------------|----------------------------|
-| Accuracy              | 0.86                | 0.89                       |
-| AUC                   | 0.90                | 0.92                       |
-| Precision             | 0.85                | 0.88                       |
-| Recall                | 0.84                | 0.87                       |
+<img width="1571" height="760" alt="evaluation_results_dt (3)" src="https://github.com/user-attachments/assets/913fb1ce-281e-407f-a0e3-ad6129656bb0" />
+<img width="1608" height="834" alt="evaluation_results_lr (2)" src="https://github.com/user-attachments/assets/43eec44c-65e1-4885-97fb-7366d6711125" />
 
 > **Final Choice:** Two-Class Decision Forest, as it achieved slightly better accuracy and AUC.
 
-#### Model Evaluation Screenshot:
-![Model Evaluation](pipeline_screenshots/model_evaluation.png)
-
----
 
 ## 🚀 Deployment Plan (Future Scope)
 The next step is to deploy this project as a **real-time endpoint** and create a simple **Streamlit web app** or test it via **Postman**.  
